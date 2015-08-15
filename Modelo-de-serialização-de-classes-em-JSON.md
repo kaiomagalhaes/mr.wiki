@@ -28,15 +28,5 @@ SUMÁRIO
 2.Classes compostas (complexas)
 
 3.Método toJSON()
-String toJSON(){
-	for(int i=0; i<totalObjetos(); i++){
-		if(obtemTipo(idObjeto) == 30){ // obtem tipo de um objeto
-			
-buildJson(30)
-				
-//...
-		}
-		// um caso contemplando cada uma das 150 e muitas classes
-	}
-}
+
 </pre>
